@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weka Oda & Mawasiliano | Bongo Classic Wear</title>
+  
+  <!-- Tunaunganisha faili lile lile la CSS (style.css) ili kurasa zote zifanane muonekano -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <!-- 1. SEHEMU YA JUU (HEADER & NAVIGATION - Inafanana na ukurasa wa kwanza) -->
+  <header class="navbar">
+    <div class="logo">
+      <h1>Bongo Classic Wear</h1>
+    </div>
+    <nav>
+      <ul>
+        <!-- Link za kurudi ukurasa wa kwanza (index.html) -->
+        <li><a href="index.html">Nyumbani (Home)</a></li>
+        <li><a href="index.html#bidhaa">Bidhaa & Bei</a></li>
+        <li><a href="index.html#kuhusu">Kuhusu Sisi & Muda</a></li>
+        <li><a href="contact.html" class="btn-oda">Weka Oda / Mawasiliano</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!--sehemu kuu ya mawasiliano na order-->
+  <main class="contact-grid-container">
+    <!--taarifa za kushoto .greed itmem 1, taarifa za mawaisiliano -->
+      <div class="contact-info">
+      <h2>Wasiliana Nasi</h2>
+      <p>Una swali au unahitaji ushauri wa mavazi? Tupigie au tutembelee dukani kwetu:</p>
+      
+      <ul>
+        <li><strong>Mahali Duka Lilipo:</strong> Soko kuu Bondeni, karibu na Samunge.</li>
+        <li><strong>Simu / WhatsApp:</strong> +255 755 510 584</li>
+        <li><strong>Barua Pepe (Email):</strong> oda@bongoclassic.co.tz</li>
+        <li><strong>Instagram / TikTok:</strong> @bongoclassicwear</li>
+      </ul>
+    </div>
+    <!-- UPANDE WA KULIA (Grid Item 2): Fomu ya Mteja Kuweka Oda -->
+    <div class="order-form-box">
+      <h2>Weka Oda Yako Hapa</h2>
+      <p>Jaza fomu hii kisha uje kuchukua mzigo wako dukani bila foleni.</p>
+
+      <!-- Mwanzo wa Fomu (HTML Form) -->
+      <form action="#" method="POST">
+        
+        <!-- Jina la Mteja -->
+        <div class="form-group">
+          <label for="jina">Jina Lako Kamili:</label>
+          <input type="text" id="jina" name="jina" placeholder="kelvin stvn erst" required>
+        </div>
+        <!-- Namba ya Simu -->
+        <div class="form-group">
+          <label for="simu">Namba ya Simu (WhatsApp):</label>
+          <input type="tel" id="simu" name="simu" placeholder="0712 000 000" required>
+        </div>
+        <!-- Kuchagua Bidhaa (Dropdown Menu) -->
+        <div class="form-group">
+          <label for="bidhaa">Chagua Nguo Unayotaka:</label>
+          <select id="bidhaa" name="bidhaa" required>
+            <option value="">-- Chagua Bidhaa --</option>
+            <option value="tshirt">T-Shirt ya Pamba - TZS 20,000</option>
+            <option value="jeans">Suruali ya Jeans - TZS 35,000</option>
+            <option value="gauni">Gauni la Kike (Classic) - TZS 45,000</option>
+            <option value="kitenge">Shati la Kitenge - TZS 30,000</option>
+          </select>
+        </div>
+        <!-- Idadi ya Bidhaa (Quantity) -->
+        <div class="form-group">
+          <label for="idadi">Idadi (Pieces Ngapi?):</label>
+          <input type="number" id="idadi" name="idadi" min="1" value="1" required>
+        </div>
+          <!-- Tarehe ya Kuja Kuchukua Mzigo (HTML5 Date Picker) -->
+        <div class="form-group">
+          <label for="tarehe">Unakuja Kuchukua Lini? (Tarehe):</label>
+          <input type="date" id="tarehe" name="tarehe" required>
+        </div>
+            <!-- Muda wa Kuja Kuchukua Mzigo (HTML5 Time Picker) -->
+        <div class="form-group">
+          <label for="muda">Saa Ngapi Utakuja? (Muda):</label>
+          <input type="time" id="muda" name="muda" required>
+        </div>
+         <!-- Maelezo ya Ziada (Mfano: Size au Rangi) -->
+        <div class="form-group">
+          <label for="maelezo">Maelezo ya Ziada (Size, Rangi, n.k.):</label>
+          <textarea id="maelezo" name="maelezo" rows="3" placeholder="Mfano: Nataka rangi nyeusi, Size L..."></textarea>
+        </div>
+           <p id="jumla-malipo" style="font-weight: bold; color: #d97706; font-size: 1.2rem; margin-bottom: 15px;">
+          Jumla ya Malipo: TZS 0
+        </p>
+              <!-- Kitufe cha Kutuma Oda -->
+        <button type="submit" class="btn-submit">Tuma Oda Yangu</button>
+</form>
+  </main>
+   <!-- 3. SEHEMU YA CHINI KABISA (FOOTER) -->
+  <footer>
+    <p>&copy; 2026 Bongo Classic Wear. Haki zote zimehifadhiwa.</p>
+  </footer>
+  <script src="project.js"></script>
+</body>

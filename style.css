@@ -1,0 +1,242 @@
+/* 1. KUONDOA NAFASI ZA ASILI ZA BROWSER (Reset) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Hii inazuia maboksi yasitanuke kupita kiasi ukiongeza padding */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  background-color: #f4f4f9; /* Rangi ya kijivu hafifu nyuma */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 2. HEADER & NAVIGATION BAR (Tunatumia Grid kugawa Logo kushoto na Menu kulia) */
+.navbar {
+  display: grid;
+  grid-template-columns: 1fr auto; /* Logo inachukua nafasi iliyobaki (1fr), Menu inachukua ukubwa wake (auto) */
+  align-items: center; /* Inapanga vitu vikae katikati kwa usawa wa wima */
+  background-color: #111827; /* Rangi nyeusi ya kisasa */
+  color: #fff;
+  padding: 15px 5%;
+}
+
+.navbar ul {
+  list-style: none; /* Inaondoa vidoti kwenye list */
+  display: grid;
+  grid-auto-flow: column; /* Inapanga link zikae mlalo mmoja (side-by-side) */
+  gap: 20px; /* Nafasi kati ya link moja na nyingine */
+  align-items: center;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none; /* Inaondoa mstari wa chini kwenye link */
+  font-weight: 500;
+}
+
+.btn-oda {
+  background-color: #f59e0b; /* Rangi ya njano/dhahabu ya kuvutia */
+  color: #111 !important;
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* 3. SEHEMU YA KARIBU (HERO SECTION) */
+.hero {
+  background-color: #1f2937;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.btn-kubwa {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #f59e0b;
+  color: #111;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+/* 4. CSS GRID YA BIDHAA NA BEI (Hapa ndipo uhondo ulipo!) */
+.products-section {
+  padding: 50px 5%;
+  text-align: center;
+}
+
+.products-section h2 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.grid-bidhaa {
+  display: grid;
+  /* MSTARI HUU NI DHAHABU: Unapanga safu wima zinazojirekebisha zenyewe kwenye kompyuta na simu! */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px; /* Nafasi kati ya boksi la nguo moja na jingine */
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Kivuli chepesi chini ya boksi */
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.bei {
+  color: #d97706;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+/* =========================================================
+   AWAMU YA 2: ABOUT & WORKING HOURS + CONTACT & ORDER FORM
+   ========================================================= */
+
+/* 5. CSS GRID YA KUHUSU SISI & MUDA WA KAZI (index.html) */
+.about-hours-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Inagawa nafasi sawa mara 2 (50% kushoto, 50% kulia) */
+  gap: 30px; /* Nafasi kati ya boksi la About na Working Hours */
+  padding: 50px 5%;
+  background-color: #fff;
+}
+
+.about-box, .hours-box {
+  background-color: #f9fafb;
+  padding: 30px;
+  border-radius: 8px;
+  border-left: 5px solid #f59e0b; /* Mstari wa urembo wa njano upande wa kushoto */
+}
+
+.about-box h2, .hours-box h2 {
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+.hours-box ul {
+  list-style: none;
+}
+
+.hours-box li {
+  margin-bottom: 10px;
+  border-bottom: 1px solid #e5e7eb; /* Mstari mwembamba wa kutenganisha siku */
+  padding-bottom: 5px;
+}
+
+/* 6. CSS GRID YA MAWASILIANO NA FOMU YA ODA (contact.html) */
+.contact-grid-container {
+  display: grid;
+  /* Upande wa mawasiliano unachukua sehemu 1 (1fr), Fomu inachukua sehemu 1.5 (1.5fr) ili iwe pana zaidi */
+  grid-template-columns: 1fr 1.5fr;
+  gap: 40px;
+  padding: 50px 5%;
+  max-width: 1200px;
+  margin: 0 auto; /* Inaiweka kontena katikati ya skrini kubwa */
+}
+
+.contact-info, .order-form-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.08);
+}
+
+.contact-info h2, .order-form-box h2 {
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+.contact-info ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.contact-info li {
+  margin-bottom: 15px;
+}
+
+/* 7. UREMBO WA VIPENGELE VYA FOMU (Inputs, Select, Button) */
+.form-group {
+  margin-bottom: 15px;
+  display: grid; /* Tunatumia Grid ndogo kupanga Label juu na Input chini */
+  gap: 5px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #374151;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  background-color: #111827;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer; /* Inabadilisha mshale wa mouse kuwa kidole */
+}
+
+.btn-submit:hover {
+  background-color: #f59e0b; /* Rangi inabadilika ukipitisha mouse juu ya kitufe */
+  color: #111;
+}
+
+/* 8. FOOTER (SEHEMU YA CHINI) */
+footer {
+  background-color: #111827;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* 9. MUONEKANO WA KWENYE SIMU (RESPONSIVE DESIGN) */
+/* Hii inafanya kazi skrini ikiwa ndogo kuliko 768px (kama simu au tablet ndogo) */
+@media (max-width: 768px) {
+  .navbar {
+    grid-template-columns: 1fr; /* Logo na Menu zinakaa juu na chini */
+    text-align: center;
+    gap: 15px;
+  }
+
+  .navbar ul {
+    grid-auto-flow: row; /* Link za menu zinashuka chini moja moja */
+    gap: 10px;
+  }
+
+    .about-hours-grid,
+  .contact-grid-container {
+    grid-template-columns: 1fr; /* Safu wima 2 zinakuwa safu wima 1 ili zisibanane kwenye simu */
+  }
+}

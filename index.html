@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bongo Classic Wear | Duka La Nguo</title>
+  <!--connecting our css file here-->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <h1>Bongo Classic Wear</h1>
+    </div>
+    <nav>
+      <!--link za kuruka kwenda sehemu mbali mbali za ukurasa huu-->
+      <ul>
+        <li><a href="index.html">Nyumbani(Home)</a></li>
+        <li href="#bidhaa">Bidhaa & Bei</li>
+        <li href="#kuhusu">Kuhusu sisi & Muda</li>
+        <li href="contact.html" class="btn-oda">Weka Oda & Mawasiliano</li>
+      </ul>
+    </nav>
+  </header>
+  <!--kukukaribisha hero section-->
+  <section class="hero">
+    <h2>Pendeza Kisasa Kwa Bei Nafuu</h2>
+    <p>tunauza nguo za kike na nguo za kiume zenye ubora wa hali ya juu kwa hapa jijini Arusha</p>
+    <a href="contact.html" class="btn-kubwa">Agiza Sasa</a>
+  </section>
+  <!--sehemu ya bidhaa na bei hapa ndipo tunaeka css grid -->
+  <section id="bidhaa" class="products-section">
+    <h2>Bidhaa Zetu Na Bei</h2>
+<!--hili ndilo contena kuu ambalo linabeba bidhaa pamoja na bei contena la div -->
+<div class="grid-bidhaa">
+  <!--boksi la kwanza grid item one-->
+  <div class="card">
+    <img src="https://www.bing.com/th?id=OIF.BZX9gLow5SeXX%2frkjUCvhA&w=136&h=152&c=8&rs=1&qlt=90&o=6&dpr=1.5&pid=ImgAns&rm=2" alt="T-Shirt ya Pamba">
+    <h3>T-Shirt Ya Pamba</h3>
+    <p>inapatikana rangi nyeupe nyeusi na blue.</p>
+    <p class="bei">TZS 20,000</p>
+
+  </div>
+  <!-- Boksi la 2 (Grid Item 2) -->
+      <div class="card">
+        <img src="https://www.bing.com/th/id/OIP.euqonZ8rEVedMlBhyby2kgHaHa?w=158&h=152&c=8&rs=1&qlt=90&o=6&dpr=1.5&pid=ImgAns&rm=2" alt="Suruali ya Jeans">
+        <h3>Suruali ya Jeans</h3>
+        <p>Size 30 hadi 38, haichuji rangi.</p>
+        <p class="bei">TZS 35,000</p>
+      </div>
+       <!-- Boksi la 3 (Grid Item 3) -->
+      <div class="card">
+        <img src="https://www.bing.com/th/id/OIP.-EFnZ-n_NtVBBIaoESQcRAHaHa?w=114&h=128&c=8&rs=1&qlt=90&o=6&dpr=1.5&pid=ImgAns&rm=2" alt="Gauni la Kike">
+        <h3>Gauni la Kike (Classic)</h3>
+        <p>Linafaa kwa ofisini na mitoko ya wikendi.</p>
+        <p class="bei">TZS 45,000</p>
+      </div>
+       <!-- Boksi la 4 (Grid Item 4) -->
+      <div class="card">
+        <img src="https://th.bing.com/th/id/OIP.2DoEo18g8Cb9dLq_ZD8u3QHaHa?w=182&h=182&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Shati la kiume">
+        <h3>Shati la Kiume</h3>
+        <p>Mishono ya kisasa ya kiume.</p>
+        <p class="bei">TZS 30,000</p>
+      </div>
+</div>
+  </section>
+<!--sehemu ya kuhusu sisi na muda wa kazi zetu tutatumia css grid hapa -->
+<section id="kuhusu" class="about-hours-grid">
+  <!--upande wa kushoto kuhusu sisi(about)-->
+  <div class="about-box">
+    <h2>Kuhusu Sisi(About Us)</h2>
+     <p>Sisi ni wauzaji wa nguo za kisasa tunapatikana Kariakoo na Mikocheni. Lengo letu ni kuhakikisha unapata nguo imara na za kisasa bila kuvunja benki.</p>
+  </div>
+  <!--muda wa kazi (working hours)-->
+  <div class="hours-box">
+    <h2>Muda Wa Kazi</h2>
+    <ul>
+      <li><strong>Jumatatu - Ijumaa:</strong> Saa 2:00 Asubuhi - Saa 2:00 Usiku</li>
+        <li><strong>Jumamosi:</strong> Saa 3:00 Asubuhi - Saa 3:00 Usiku</li>
+        <li><strong>Jumapili:</strong> Saa 4:00 Asubuhi - Saa 12:00 Jioni</li>
+    </ul>
+  </div>
+</section>
+<!--sehemu ya chini kabisa footer part-->
+  <footer>
+    <p>&copy; 2026 Bongo Classic Wear. Haki zote zimehifadhiwa.</p>
+  </footer>
+    <script src="project.js"></script>
+  
+</body>
+</html>
